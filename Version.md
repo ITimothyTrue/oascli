@@ -1,4 +1,7 @@
-### v1.0.9 (Oct 17, 2026) (cur)
+### v1.1.0 (Dec 25, 2026) (cur)
+1. Refine different oauth/oidc authentication types: secret, authcode, device, mtls
+
+### v1.0.9 (Oct 17, 2026)
 1. Support 'source' command to execute in batch mode
 2. Some fixes in schemas and authentications: '@' and '.' chars in MCP parameters, indirect $ref, re-auth device code
 
@@ -14,7 +17,7 @@
 1. Support embedded schemas
 2. Re-designed use cases
 
-### v1.0.5 (Jul 03, 2026)
+### v1.0.5 (Jul 3, 2026)
 1. Support 'oidc' authentication
 2. Enhance 'oauth' to support Authorization Code
 3. Enhance suggestions
